@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>AI 灵感卡牌生成器</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="stage" aria-label="AI 灵感卡牌生成器">
+      <div class="card-wrap">
+        <div class="card" id="card" role="button" tabindex="0" aria-label="点击翻转卡牌获取灵感">
+          <div class="card__inner">
+            <section class="card__face card__face--front" aria-label="卡牌正面">
+              <div class="card__pattern" aria-hidden="true"></div>
+              <div class="card__front-content">
+                <div class="card__kicker">AI 灵感卡牌</div>
+                <div class="card__title">点击获取灵感</div>
+              </div>
+            </section>
+
+            <section class="card__face card__face--back" aria-label="卡牌背面">
+              <div class="card__back-content">
+                <div class="card__back-title">今日灵感</div>
+                <blockquote class="card__quote" id="quote">
+                  “先让一个念头变得足够清晰，再让它变得足够大胆。”
+                </blockquote>
+                <div class="card__hint">再次点击可翻回</div>
+              </div>
+            </section>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
